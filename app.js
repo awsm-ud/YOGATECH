@@ -297,7 +297,7 @@ startBtn.addEventListener("click", async () => {
     statusOverlay.textContent = "Loading Teachable Machine model...";
     let baseURL = document.getElementById("modelUrlInput").value.trim();
     if (!baseURL) {
-      baseURL = "./model/";
+      baseURL = "./";
     } else if (!baseURL.endsWith("/")) {
       baseURL += "/";
     }
